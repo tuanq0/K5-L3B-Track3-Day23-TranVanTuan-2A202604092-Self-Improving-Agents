@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Dùng ngưỡng mẫu trước khi xem val: yêu cầu tăng ròng ít nhất 4/40 cặp (+10 điểm phần trăm), giới hạn tối đa 2 bài bị hỏng và không chấp nhận hỏng bài protected hoặc lỗi critical. Giới hạn token tăng 20% để tránh đổi cải thiện lấy chi phí quá lớn. Không bắt buộc ý nghĩa thống kê vì p-value và CI vẫn được báo cáo; alpha 0.10 chỉ áp dụng nếu bật điều kiện này. Bắt buộc smoke đạt 3/3. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
