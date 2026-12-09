@@ -1,8 +1,12 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "The chunking loop likely omits the final partial batch and does not reject empty input or nonpositive sizes.",
+  "lesson": "Keep the final partial batch when dividing items into batches. Reject empty input and nonpositive batch sizes.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 10.0,
+  "predicted_token_change_pct": 5.0
 }
